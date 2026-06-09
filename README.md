@@ -1,5 +1,19 @@
-## Hi there 👋
+# Hi, I'm Siddhanth
 
+High school student interested in:
+
+- Quantitative Economics
+- Investment Banking
+- Artificial Intelligence
+- Data Science
+
+Currently Learning:
+- CS50x
+- Python
+- Data Analysis
+- Financial Markets
+
+Projects Coming Soon.
 <!--
 **siddhanth-anbarasan/siddhanth-anbarasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
